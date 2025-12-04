@@ -1,0 +1,5 @@
+1)git init--> it initialize the local repository.
+2) git status--> show our current status of our working tree.
+(working tree) means 
+3)git add <file name> --> add one file and see the status 
+4) git add .--> to add one to more file  
