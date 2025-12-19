@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background: #f3f4f6; color: #111827; }
+.container { max-width: 700px; margin: 40px auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+form { display:flex; gap: 10px; align-items: center; margin-bottom: 16px; }
+form input { padding: 8px 10px; flex: 1; }
+button { padding: 8px 12px; }
+.hidden { display: none; }
+.note { font-size: .9rem; color: #4b5563; }
+#content { margin-top: 8px; }
